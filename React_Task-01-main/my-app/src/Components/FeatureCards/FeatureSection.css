@@ -1,0 +1,9 @@
+.features-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+  max-width: 1000px; /* Constrain width for alignment */
+  margin: 0 auto; /* Center the grid */
+}
